@@ -9,7 +9,9 @@
 //Service 4: Allows you to directly input scores based on the name list stored in ren.txt. This name list is automatically saved after every program run.
 //It is extremely convenient for teachers to use.
 //Note: Please make sure cheng.txt, ren.txt, and the program are placed in the same folder.
-
+//i18n Note: This program was written with Chinese user interface strings. 
+//If you do not understand Chinese, you can use AI tools to translate 
+//the strings in the source code into English.
 #include <iostream>
 #include <string>
 #include <fstream>
